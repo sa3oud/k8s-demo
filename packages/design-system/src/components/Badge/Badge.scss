@@ -1,0 +1,21 @@
+@use '../../styles/tokens/tokens' as t;
+@use '../../styles/mixins/mixins' as m;
+
+.ds-badge {
+  @include m.flex-row(t.$space-1);
+  @include m.label;
+  display: inline-flex; align-items: center;
+  border-radius: t.$radius-full; font-family: t.$font-family-base;
+
+  &--sm { padding: 0 t.$space-2; line-height: 1.5rem; }
+  &--md { padding: t.$space-1 t.$space-3; }
+
+  &--default  { background: t.$elevated; color: t.$text-muted; border: 1px solid t.$border; }
+  &--success  { background: rgba(123, 163, 143, 0.15); color: t.$sage; }
+  &--warning  { background: rgba(212, 165, 116, 0.15); color: t.$gold; }
+  &--danger   { background: rgba(224, 122, 95, 0.15);  color: t.$accent; }
+  &--info     { background: rgba(93, 156, 236, 0.15);  color: t.$blue; }
+  &--purple   { background: rgba(139, 126, 200, 0.15); color: t.$purple; }
+
+  &__dot { width: 5px; height: 5px; border-radius: 50%; background: currentColor; flex-shrink: 0; }
+}

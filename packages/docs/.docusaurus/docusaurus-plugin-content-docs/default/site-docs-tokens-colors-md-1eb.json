@@ -1,0 +1,26 @@
+{
+  "id": "tokens/colors",
+  "title": "Colors",
+  "description": "Brand",
+  "source": "@site/docs/tokens/colors.md",
+  "sourceDirName": "tokens",
+  "slug": "/tokens/colors",
+  "permalink": "/tokens/colors",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1
+  },
+  "sidebar": "docs",
+  "previous": {
+    "title": "Input",
+    "permalink": "/components/input"
+  },
+  "next": {
+    "title": "Typography",
+    "permalink": "/tokens/typography"
+  }
+}

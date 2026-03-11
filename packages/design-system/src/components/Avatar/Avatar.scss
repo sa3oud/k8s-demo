@@ -1,0 +1,31 @@
+@use '../../styles/tokens/tokens' as t;
+@use '../../styles/mixins/mixins' as m;
+
+.ds-avatar {
+  @include m.flex-center;
+  border-radius: t.$radius-full;
+  border: t.$border-width-1 solid t.$border;
+  background: t.$elevated;
+  overflow: hidden;
+  flex-shrink: 0;
+
+  &--xs  { width: 1.5rem;  height: 1.5rem;  font-size: t.$font-size-xs; }
+  &--sm  { width: 2rem;    height: 2rem;    font-size: t.$font-size-xs; }
+  &--md  { width: 2.5rem;  height: 2.5rem;  font-size: t.$font-size-sm; }
+  &--lg  { width: 3.5rem;  height: 3.5rem;  font-size: t.$font-size-base; }
+  &--xl  { width: 5rem;    height: 5rem;    font-size: t.$font-size-xl; }
+
+  &--romantic { border-color: rgba(224, 122, 95, 0.4); }
+  &--collab   { border-color: rgba(139, 126, 200, 0.4); }
+  &--tandem   { border-color: rgba(123, 163, 143, 0.4); }
+
+  &__img { width: 100%; height: 100%; object-fit: cover; }
+
+  &__initials {
+    color: t.$text-muted;
+    font-weight: t.$font-weight-light;
+    letter-spacing: t.$tracking-wider;
+    line-height: 1;
+    user-select: none;
+  }
+}

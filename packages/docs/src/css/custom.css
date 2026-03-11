@@ -1,0 +1,17 @@
+:root {
+  --ifm-color-primary: #e07a5f;
+  --ifm-color-primary-dark: #d16850;
+  --ifm-color-primary-light: #e8927b;
+  --ifm-background-color: #050508;
+  --ifm-background-surface-color: #0a0a0f;
+  --ifm-font-family-base: system-ui, sans-serif;
+  --ifm-code-font-size: 85%;
+}
+
+[data-theme='dark'] {
+  --ifm-background-color: #050508;
+  --ifm-background-surface-color: #0a0a0f;
+  --ifm-navbar-background-color: #0a0a0f;
+  --ifm-footer-background-color: #0a0a0f;
+  --ifm-color-emphasis-300: rgba(240,240,242,0.1);
+}

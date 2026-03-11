@@ -1,0 +1,28 @@
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: t.$space-1;
+  padding: t.$space-2 t.$space-3;
+  border-radius: t.$radius-full;
+  border: 1px solid t.$border;
+  background: t.$elevated;
+  color: t.$text-muted;
+  font-size: t.$font-size-xs;
+  font-weight: t.$font-weight-medium;
+  letter-spacing: t.$tracking-wide;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all t.$transition-fast;
+  font-family: inherit;
+
+  &:hover { border-color: rgba(240,240,242,0.2); color: t.$text-primary; }
+
+  &--active {
+    border-color: t.$accent;
+    color: t.$accent;
+    background: rgba(224,122,95,0.08);
+  }
+
+  &__glyph { font-size: 0.9em; }
+}

@@ -1,0 +1,44 @@
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: t.$space-1;
+
+  &__label {
+    font-size: t.$font-size-xs;
+    font-weight: t.$font-weight-medium;
+    letter-spacing: t.$tracking-wider;
+    text-transform: uppercase;
+    color: t.$text-muted;
+  }
+
+  &__input {
+    background: t.$elevated;
+    border: 1px solid t.$border;
+    border-radius: t.$radius-base;
+    color: t.$text-primary;
+    font-size: t.$font-size-sm;
+    font-family: inherit;
+    padding: t.$space-3 t.$space-4;
+    transition: border-color t.$transition-fast, box-shadow t.$transition-fast;
+    width: 100%;
+
+    &::placeholder { color: t.$text-muted; }
+    &:hover { border-color: rgba(240,240,242,0.15); }
+    &:focus {
+      outline: none;
+      border-color: t.$accent;
+      box-shadow: 0 0 0 3px rgba(224,122,95,0.12);
+    }
+  }
+
+  &--error &__input {
+    border-color: t.$accent;
+  }
+
+  &__message {
+    font-size: t.$font-size-xs;
+    color: t.$text-muted;
+    &--error { color: t.$accent; }
+  }
+}

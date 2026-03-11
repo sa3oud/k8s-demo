@@ -1,0 +1,30 @@
+
+.progress {
+  display: flex;
+  align-items: center;
+  gap: t.$space-3;
+  width: 100%;
+
+  &__track {
+    flex: 1;
+    height: 2px;
+    background: t.$border;
+    border-radius: t.$radius-full;
+    overflow: hidden;
+  }
+
+  &__fill {
+    height: 100%;
+    background: t.$accent;
+    border-radius: t.$radius-full;
+    transition: width 400ms ease;
+  }
+
+  &__label {
+    font-size: t.$font-size-xs;
+    color: t.$text-muted;
+    letter-spacing: t.$tracking-wider;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+}

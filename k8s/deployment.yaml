@@ -1,0 +1,153 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: design-system-storybook
+  namespace: default
+  labels:
+    app: design-system
+    component: storybook
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: design-system
+      component: storybook
+  template:
+    metadata:
+      labels:
+        app: design-system
+        component: storybook
+    spec:
+      containers:
+        - name: storybook
+          image: k8s-design-system:latest
+          imagePullPolicy: Never
+          ports:
+            - containerPort: 80
+          resources:
+            requests:
+              cpu: "100m"
+              memory: "128Mi"
+            limits:
+              cpu: "250m"
+              memory: "256Mi"
+          livenessProbe:
+            httpGet:
+              path: /
+              port: 80
+            initialDelaySeconds: 10
+            periodSeconds: 30
+          readinessProbe:
+            httpGet:
+              path: /
+              port: 80
+            initialDelaySeconds: 5
+            periodSeconds: 10
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: design-system-docs
+  namespace: default
+  labels:
+    app: design-system
+    component: docs
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: design-system
+      component: docs
+  template:
+    metadata:
+      labels:
+        app: design-system
+        component: docs
+    spec:
+      containers:
+        - name: docs
+          image: k8s-design-system-docs:v9
+          imagePullPolicy: Never
+          ports:
+            - containerPort: 80
+          resources:
+            requests:
+              cpu: "50m"
+              memory: "64Mi"
+            limits:
+              cpu: "150m"
+              memory: "128Mi"
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: design-system-survey
+  namespace: default
+  labels:
+    app: design-system
+    component: survey
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: design-system
+      component: survey
+  template:
+    metadata:
+      labels:
+        app: design-system
+        component: survey
+    spec:
+      containers:
+        - name: survey
+          image: k8s-design-system-survey:v2
+          imagePullPolicy: Never
+          ports:
+            - containerPort: 80
+          resources:
+            requests:
+              cpu: "50m"
+              memory: "64Mi"
+            limits:
+              cpu: "150m"
+              memory: "128Mi"
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: design-system-api
+  namespace: default
+  labels:
+    app: design-system
+    component: api
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: design-system
+      component: api
+  template:
+    metadata:
+      labels:
+        app: design-system
+        component: api
+    spec:
+      containers:
+        - name: api
+          image: k8s-design-system-api:latest
+          imagePullPolicy: Never
+          ports:
+            - containerPort: 3001
+          resources:
+            requests:
+              cpu: "50m"
+              memory: "64Mi"
+            limits:
+              cpu: "150m"
+              memory: "128Mi"
+          livenessProbe:
+            httpGet:
+              path: /health
+              port: 3001
+            initialDelaySeconds: 5
+            periodSeconds: 10

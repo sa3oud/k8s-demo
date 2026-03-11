@@ -1,0 +1,127 @@
+// ─── BonoboLab Design System Tokens ──────────────────────────
+// Sophisticated, elevated design language — dark-first
+
+// ─── Background Layers ───────────────────────────────────────
+$bg:       #050508;   // Deepest background
+$surface:  #0a0a0f;   // Surface layer
+$elevated: #12121a;   // Elevated cards
+$card:     #12121a;   // Card background
+
+// ─── Light Theme Backgrounds ─────────────────────────────────
+$bg-light:       #F5F5DC;  // Beige
+$surface-light:  #FEFEF8;
+$elevated-light: #F0F0E8;
+
+// ─── Text ────────────────────────────────────────────────────
+$text-primary:  #f0f0f2;
+$text-muted:    rgba(240, 240, 242, 0.4);
+$text-subtle:   rgba(240, 240, 242, 0.08);
+
+$text-primary-light: #0A0A0A;
+$text-muted-light:   rgba(10, 10, 10, 0.6);
+$text-subtle-light:  rgba(10, 10, 10, 0.04);
+
+// ─── Brand / Accent Colors ───────────────────────────────────
+$accent:  #e07a5f;   // Coral — warmth, allure, romantic
+$sage:    #7ba38f;   // Sage — growth, balance, tandem
+$purple:  #8b7ec8;   // Purple — creativity, collaboration
+$blue:    #5d9cec;   // Blue — trust, professional
+$gold:    #d4a574;   // Gold — premium, excellence
+
+// Light mode deeper variants
+$accent-light:  #d16850;
+$sage-light:    #5d8a72;
+$purple-light:  #7565b8;
+$blue-light:    #4a88d8;
+$gold-light:    #c28d54;
+
+// ─── Connection Type Colors ───────────────────────────────────
+$color-romantic: $accent;   // Coral
+$color-tandem:   $sage;     // Sage
+$color-collab:   $purple;   // Purple
+$color-both:     $blue;     // Blue
+$color-default:  $gold;     // Gold
+
+// ─── Borders ─────────────────────────────────────────────────
+$border:       rgba(240, 240, 242, 0.06);
+$border-light: rgba(10, 10, 10, 0.08);
+
+// ─── Semantic (mapped to brand) ───────────────────────────────
+$color-success: $sage;
+$color-danger:  $accent;
+$color-warning: $gold;
+$color-info:    $blue;
+
+// ─── Typography ───────────────────────────────────────────────
+$font-family-base: var(--font-sans), system-ui, sans-serif;
+$font-family-mono: 'JetBrains Mono', 'Fira Code', monospace;
+
+$font-size-xs:   0.75rem;    // 12px
+$font-size-sm:   0.875rem;   // 14px
+$font-size-base: 1rem;       // 16px
+$font-size-lg:   1.125rem;   // 18px
+$font-size-xl:   1.25rem;    // 20px
+$font-size-2xl:  1.5rem;     // 24px
+$font-size-3xl:  1.875rem;   // 30px
+
+$font-weight-extralight: 200;
+$font-weight-light:      300;
+$font-weight-regular:    400;
+$font-weight-medium:     500;
+$font-weight-semibold:   600;
+
+// ─── Letter Spacing ───────────────────────────────────────────
+$tracking-tight:   -0.02em;
+$tracking-normal:  0;
+$tracking-wide:    0.05em;
+$tracking-wider:   0.1em;
+$tracking-widest:  0.2em;
+
+// ─── Spacing ─────────────────────────────────────────────────
+$space-xs: 0.25rem;   // 4px
+$space-sm: 0.5rem;    // 8px
+$space-1:  0.25rem;
+$space-2:  0.5rem;
+$space-3:  0.75rem;
+$space-4:  1rem;
+$space-5:  1.25rem;
+$space-6:  1.5rem;
+$space-8:  2rem;
+$space-10: 2.5rem;
+$space-12: 3rem;
+$space-md: 1rem;
+$space-lg: 1.5rem;
+$space-xl: 2rem;
+$space-2xl: 3rem;
+$space-3xl: 4rem;
+
+// ─── Border Radius ────────────────────────────────────────────
+$radius-sm:   0.375rem;  // 6px
+$radius-base: 0.5rem;    // 8px
+$radius-md:   0.5rem;
+$radius-lg:   0.75rem;   // 12px
+$radius-xl:   1rem;      // 16px
+$radius-2xl:  1.5rem;    // 24px
+$radius-full: 9999px;
+
+// ─── Border Widths ────────────────────────────────────────────
+$border-width-1: 1px;
+$border-width-2: 2px;
+
+// ─── Shadows ─────────────────────────────────────────────────
+$shadow-subtle:   0 1px 2px rgba(0, 0, 0, 0.05);
+$shadow-card:     0 4px 6px rgba(0, 0, 0, 0.1);
+$shadow-elevated: 0 10px 15px rgba(0, 0, 0, 0.15);
+$shadow-sm:       $shadow-subtle;
+$shadow-md:       $shadow-card;
+$shadow-lg:       $shadow-elevated;
+
+// ─── Transitions ─────────────────────────────────────────────
+$transition-fast:   150ms ease;
+$transition-normal: 300ms ease;
+$transition-slow:   500ms ease;
+
+// ─── Glyphs (Unicode, NO emojis) ─────────────────────────────
+// Used as CSS content values or passed to components
+// signal: ◈  hex: ⬡  triangle: △  link: ⟁  chat: ◇
+// dashboard: ⬢  discover: ◎  profile: ◉  key: ⚷  star: ✦

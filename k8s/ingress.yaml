@@ -1,0 +1,47 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: design-system-ingress
+  namespace: default
+  annotations:
+    # We remove the rewrite-target to ensure /api reaches the backend as /api
+    kubernetes.io/ingress.class: nginx
+spec:
+  rules:
+    - host: design-system.local
+      http:
+        paths:
+          - path: /api
+            pathType: Prefix
+            backend:
+              service:
+                name: design-system-api-svc
+                port:
+                  number: 3001
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: design-system-svc
+                port:
+                  number: 80
+    - host: docs.design-system.local
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: design-system-docs-svc
+                port:
+                  number: 80
+    - host: survey.design-system.local
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: design-system-survey-svc
+                port:
+                  number: 80

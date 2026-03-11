@@ -1,0 +1,53 @@
+@use '../../styles/tokens/tokens' as t;
+@use '../../styles/mixins/mixins' as m;
+
+.ds-card {
+  background: t.$card;
+  border: t.$border-width-1 solid t.$border;
+  border-radius: t.$radius-xl;
+  padding: t.$space-6;
+  transition: border-color t.$transition-normal, box-shadow t.$transition-normal;
+
+  &--elevated {
+    background: t.$elevated;
+    box-shadow: t.$shadow-elevated;
+  }
+
+  &--interactive {
+    cursor: pointer;
+    &:hover { border-color: rgba(240, 240, 242, 0.15); box-shadow: t.$shadow-card; }
+    &:focus-visible { @include m.focus-ring; }
+  }
+
+  // Connection type variants
+  &--romantic {
+    border-color: rgba(224, 122, 95, 0.25);
+    &:hover { border-color: t.$accent; @include m.glow(t.$accent); }
+  }
+  &--collab {
+    border-color: rgba(139, 126, 200, 0.25);
+    &:hover { border-color: t.$purple; @include m.glow(t.$purple); }
+  }
+  &--tandem {
+    border-color: rgba(123, 163, 143, 0.25);
+    &:hover { border-color: t.$sage; @include m.glow(t.$sage); }
+  }
+
+  &__header {
+    @include m.flex-row(t.$space-2);
+    margin-bottom: t.$space-4;
+  }
+
+  &__glyph {
+    font-size: t.$font-size-lg;
+    color: t.$text-muted;
+    line-height: 1;
+  }
+
+  &__label {
+    @include m.label;
+    color: t.$text-muted;
+  }
+
+  &__body { color: t.$text-primary; }
+}

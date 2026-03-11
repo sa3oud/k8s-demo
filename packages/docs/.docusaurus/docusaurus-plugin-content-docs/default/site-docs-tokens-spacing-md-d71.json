@@ -1,0 +1,22 @@
+{
+  "id": "tokens/spacing",
+  "title": "Spacing",
+  "description": "4px base grid.",
+  "source": "@site/docs/tokens/spacing.md",
+  "sourceDirName": "tokens",
+  "slug": "/tokens/spacing",
+  "permalink": "/tokens/spacing",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "sidebar_position": 3
+  },
+  "sidebar": "docs",
+  "previous": {
+    "title": "Typography",
+    "permalink": "/tokens/typography"
+  }
+}

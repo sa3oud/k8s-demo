@@ -1,0 +1,78 @@
+{
+  "docusaurus-plugin-content-docs": {
+    "default": {
+      "path": "/",
+      "versions": [
+        {
+          "name": "current",
+          "label": "Next",
+          "isLast": true,
+          "path": "/",
+          "mainDocId": "intro",
+          "docs": [
+            {
+              "id": "components/avatar",
+              "path": "/components/avatar",
+              "sidebar": "docs"
+            },
+            {
+              "id": "components/badge",
+              "path": "/components/badge",
+              "sidebar": "docs"
+            },
+            {
+              "id": "components/button",
+              "path": "/components/button",
+              "sidebar": "docs"
+            },
+            {
+              "id": "components/card",
+              "path": "/components/card",
+              "sidebar": "docs"
+            },
+            {
+              "id": "components/chip",
+              "path": "/components/chip",
+              "sidebar": "docs"
+            },
+            {
+              "id": "components/input",
+              "path": "/components/input",
+              "sidebar": "docs"
+            },
+            {
+              "id": "intro",
+              "path": "/intro",
+              "sidebar": "docs"
+            },
+            {
+              "id": "tokens/colors",
+              "path": "/tokens/colors",
+              "sidebar": "docs"
+            },
+            {
+              "id": "tokens/spacing",
+              "path": "/tokens/spacing",
+              "sidebar": "docs"
+            },
+            {
+              "id": "tokens/typography",
+              "path": "/tokens/typography",
+              "sidebar": "docs"
+            }
+          ],
+          "draftIds": [],
+          "sidebars": {
+            "docs": {
+              "link": {
+                "path": "/intro",
+                "label": "intro"
+              }
+            }
+          }
+        }
+      ],
+      "breadcrumbs": true
+    }
+  }
+}

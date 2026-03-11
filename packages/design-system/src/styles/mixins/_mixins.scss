@@ -1,0 +1,86 @@
+@use '../tokens/tokens' as t;
+
+// ─── Focus Ring (uses brand accent) ──────────────────────────
+@mixin focus-ring($color: t.$accent) {
+  outline: 2px solid $color;
+  outline-offset: 2px;
+}
+
+// ─── Glow (brand shadow helper) ──────────────────────────────
+@mixin glow($color) {
+  box-shadow: 0 0 20px #{$color}40;
+}
+
+// ─── Typography ───────────────────────────────────────────────
+@mixin text-style($size, $weight: t.$font-weight-regular, $line-height: 1.5) {
+  font-size: $size;
+  font-weight: $weight;
+  line-height: $line-height;
+}
+
+@mixin label($tracking: t.$tracking-wider) {
+  font-size: t.$font-size-xs;
+  font-weight: t.$font-weight-medium;
+  letter-spacing: $tracking;
+  text-transform: uppercase;
+}
+
+// ─── Flex Helpers ─────────────────────────────────────────────
+@mixin flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@mixin flex-row($gap: 0) {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: $gap;
+}
+
+// ─── Surface Layers ───────────────────────────────────────────
+@mixin surface {
+  background: t.$surface;
+  border: t.$border-width-1 solid t.$border;
+  border-radius: t.$radius-lg;
+}
+
+@mixin card {
+  background: t.$card;
+  border: t.$border-width-1 solid t.$border;
+  border-radius: t.$radius-xl;
+}
+
+@mixin elevated {
+  background: t.$elevated;
+  border: t.$border-width-1 solid t.$border;
+  border-radius: t.$radius-xl;
+  box-shadow: t.$shadow-elevated;
+}
+
+// ─── Truncate ─────────────────────────────────────────────────
+@mixin truncate {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+// ─── Visually Hidden (a11y) ───────────────────────────────────
+@mixin visually-hidden {
+  position: absolute;
+  width: 1px; height: 1px;
+  padding: 0; margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+
+// ─── Responsive ───────────────────────────────────────────────
+@mixin breakpoint-up($bp) {
+  $breakpoints: ('sm': 640px, 'md': 768px, 'lg': 1024px, 'xl': 1280px);
+  @if map-has-key($breakpoints, $bp) {
+    @media (min-width: map-get($breakpoints, $bp)) { @content; }
+  }
+}

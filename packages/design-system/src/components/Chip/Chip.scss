@@ -1,0 +1,35 @@
+@use '../../styles/tokens/tokens' as t;
+@use '../../styles/mixins/mixins' as m;
+
+.ds-chip {
+  @include m.flex-row(t.$space-1);
+  @include m.label;
+  display: inline-flex; align-items: center;
+  padding: t.$space-1 t.$space-3;
+  border-radius: t.$radius-full;
+  background: t.$elevated;
+  border: t.$border-width-1 solid t.$border;
+  color: t.$text-muted;
+  transition: border-color t.$transition-fast, color t.$transition-fast, background t.$transition-fast;
+
+  &--clickable { cursor: pointer;
+    &:hover { border-color: rgba(240, 240, 242, 0.2); color: t.$text-primary; }
+    &:focus-visible { @include m.focus-ring; }
+  }
+
+  &--active { color: t.$text-primary; border-color: rgba(240, 240, 242, 0.3); }
+
+  &--romantic { &.ds-chip--active, &:hover { border-color: t.$accent; color: t.$accent; background: rgba(224,122,95,0.08); } }
+  &--collab   { &.ds-chip--active, &:hover { border-color: t.$purple; color: t.$purple; background: rgba(139,126,200,0.08); } }
+  &--tandem   { &.ds-chip--active, &:hover { border-color: t.$sage; color: t.$sage; background: rgba(123,163,143,0.08); } }
+  &--gold     { &.ds-chip--active, &:hover { border-color: t.$gold; color: t.$gold; background: rgba(212,165,116,0.08); } }
+
+  &__glyph { font-size: 0.8em; line-height: 1; }
+  &__label { line-height: 1; }
+  &__remove {
+    background: none; border: none; cursor: pointer;
+    color: currentColor; opacity: 0.5; padding: 0; margin-left: t.$space-1;
+    font-size: 0.7em; line-height: 1;
+    &:hover { opacity: 1; }
+  }
+}

@@ -1,0 +1,72 @@
+
+.step {
+  display: flex;
+  flex-direction: column;
+  gap: t.$space-8;
+  width: 100%;
+
+  &--center { align-items: center; }
+
+  &__header {
+    display: flex;
+    flex-direction: column;
+    gap: t.$space-3;
+  }
+
+  &__glyph {
+    font-size: t.$font-size-xl;
+    color: t.$accent;
+  }
+
+  &__title {
+    font-size: t.$font-size-2xl;
+    font-weight: t.$font-weight-extralight;
+    color: t.$text-primary;
+    letter-spacing: t.$tracking-wide;
+  }
+
+  &__subtitle {
+    font-size: t.$font-size-sm;
+    color: t.$text-muted;
+    line-height: 1.8;
+    max-width: 48ch;
+  }
+
+  &__fields {
+    display: flex;
+    flex-direction: column;
+    gap: t.$space-5;
+  }
+
+  &__toggle-group {
+    display: flex;
+    flex-direction: column;
+    gap: t.$space-3;
+  }
+
+  &__toggle-label {
+    font-size: t.$font-size-xs;
+    font-weight: t.$font-weight-medium;
+    letter-spacing: t.$tracking-wider;
+    text-transform: uppercase;
+    color: t.$text-muted;
+  }
+
+  &__chips {
+    display: flex;
+    gap: t.$space-2;
+
+    &--wrap { flex-wrap: wrap; }
+  }
+
+  &__actions {
+    display: flex;
+    padding-top: t.$space-2;
+
+    &--row {
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: center;
+    }
+  }
+}

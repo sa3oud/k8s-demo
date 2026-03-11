@@ -1,0 +1,26 @@
+{
+  "id": "components/chip",
+  "title": "Chip",
+  "description": "Compact interactive tags for skills, filters, and connection labels.",
+  "source": "@site/docs/components/chip.md",
+  "sourceDirName": "components",
+  "slug": "/components/chip",
+  "permalink": "/components/chip",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 5,
+  "frontMatter": {
+    "sidebar_position": 5
+  },
+  "sidebar": "docs",
+  "previous": {
+    "title": "Avatar",
+    "permalink": "/components/avatar"
+  },
+  "next": {
+    "title": "Input",
+    "permalink": "/components/input"
+  }
+}

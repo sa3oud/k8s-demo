@@ -1,0 +1,26 @@
+{
+  "id": "components/button",
+  "title": "Button",
+  "description": "Primary interactive element. Variants map to connection types.",
+  "source": "@site/docs/components/button.md",
+  "sourceDirName": "components",
+  "slug": "/components/button",
+  "permalink": "/components/button",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1
+  },
+  "sidebar": "docs",
+  "previous": {
+    "title": "BonoboLab Design System",
+    "permalink": "/intro"
+  },
+  "next": {
+    "title": "Badge",
+    "permalink": "/components/badge"
+  }
+}

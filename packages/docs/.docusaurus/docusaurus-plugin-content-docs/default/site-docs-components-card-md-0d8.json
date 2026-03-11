@@ -1,0 +1,26 @@
+{
+  "id": "components/card",
+  "title": "Card",
+  "description": "Surface container with connection type variants and glow hover effects.",
+  "source": "@site/docs/components/card.md",
+  "sourceDirName": "components",
+  "slug": "/components/card",
+  "permalink": "/components/card",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "sidebar_position": 3
+  },
+  "sidebar": "docs",
+  "previous": {
+    "title": "Badge",
+    "permalink": "/components/badge"
+  },
+  "next": {
+    "title": "Avatar",
+    "permalink": "/components/avatar"
+  }
+}
